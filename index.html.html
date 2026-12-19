@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Undangan Pernikahan – Muhammad Ade Kuesini</title>
+<meta name="claude:search" content="Undangan pernikahan digital berbahasa Indonesia berbasis teks untuk Muhammad Ade Kuesini. Berisi data kedua mempelai, orang tua, waktu dan lokasi acara di Rumpin, Bogor, serta formulir konfirmasi kehadiran yang dikirim lewat WhatsApp. Tampilan elegan, satu halaman.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#faf6ef;--card:#fffdf8;--ink:#3b3228;--muted:#7a6c5d;--gold:#a8802f;--line:#e3d6bd;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1814;--card:#262019;--ink:#f1e8d8;--muted:#b9a98f;--gold:#d4aa55;--line:#4a3f2f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1814;--card:#262019;--ink:#f1e8d8;--muted:#b9a98f;--gold:#d4aa55;--line:#4a3f2f;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Lato,system-ui,sans-serif;line-height:1.7;text-align:center}
+.wrap{max-width:560px;margin:0 auto;padding:0 20px}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin:0}
+.small{font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.hero{padding:72px 0 48px}
+.hero h1{font-size:2.6rem;line-height:1.15;margin:14px 0}
+.amp{font-family:'Cormorant Garamond',Georgia,serif;font-size:2rem;color:var(--gold)}
+.orn{color:var(--gold);letter-spacing:.5em;margin:10px 0}
+p{margin:.6em 0}.muted{color:var(--muted)}
+.name{font-size:1.9rem;color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:18px}
+.row{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.big{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem}
+form{text-align:left;margin-top:20px}
+label{display:block;font-size:.85rem;margin:14px 0 6px;color:var(--muted)}
+input,select,textarea{width:100%;padding:12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px}
+textarea{min-height:80px;resize:vertical}
+.opts{display:flex;gap:10px}
+.opts label{flex:1;margin:0;display:flex;align-items:center;gap:8px;padding:12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);cursor:pointer}
+.opts input{width:auto}
+button{width:100%;margin-top:20px;padding:14px;font:inherit;font-weight:700;color:#fff;background:var(--gold);border:0;border-radius:10px;cursor:pointer}
+button.alt{background:transparent;color:var(--gold);border:1px solid var(--gold);margin-top:10px}
+#msg{margin-top:14px;font-size:.9rem;color:var(--muted)}
+footer{padding:30px 0 40px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<section class="hero">
+  <div class="small">Undangan Pernikahan</div>
+  <h1 id="hero-title"></h1>
+  <div class="orn">✦ ✦ ✦</div>
+  <p class="muted">Minggu, 27 Desember 2026</p>
+</section>
+
+<section>
+  <p class="muted">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+  <p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami dan mengundang Bapak/Ibu/Saudara/i untuk hadir memberikan doa restu.</p>
+</section>
+
+<section>
+  <div class="small">Mempelai Wanita</div>
+  <h2 class="name" id="bride"></h2>
+  <p class="muted">(Yaya)</p>
+  <p class="muted">putri dari<br><strong>Bpk. Subli</strong> &amp; <strong>Ibu Dede Aryana</strong></p>
+  <div class="amp">dengan</div>
+  <div class="small">Mempelai Pria</div>
+  <h2 class="name">Muhammad Ade Kuesini</h2>
+  <p class="muted">(Uwes / Ade)</p>
+  <p class="muted">putra dari<br><strong>Bpk. H. Asmuni</strong> &amp; <strong>Ibu Hj. Yoyoh</strong></p>
+</section>
+
+<section>
+  <div class="small">Waktu &amp; Tempat</div>
+  <div class="card">
+    <div class="big">Minggu, 27 Desember 2026</div>
+    <p>Pukul 08:00 WIB – selesai</p>
+    <div class="orn">· · ·</div>
+    <p><strong>Lokasi Acara</strong><br>Kp. Sirampog RT 04/05, Desa Cipinang,<br>Kec. Rumpin, Kab. Bogor</p>
+    <button class="alt" id="map" type="button">Buka di Google Maps</button>
+  </div>
+</section>
+
+<section>
+  <div class="small">Konfirmasi Kehadiran</div>
+  <p class="muted">Mohon konfirmasi kehadiran Anda agar kami dapat mempersiapkan acara dengan baik.</p>
+  <form id="rsvp">
+    <label for="nama">Nama</label>
+    <input id="nama" required maxlength="80" placeholder="Nama lengkap">
+    <label>Kehadiran</label>
+    <div class="opts">
+      <label><input type="radio" name="hadir" value="Hadir" checked> Hadir</label>
+      <label><input type="radio" name="hadir" value="Tidak dapat hadir"> Tidak hadir</label>
+    </div>
+    <label for="jml">Jumlah tamu</label>
+    <select id="jml"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+    <label for="ucap">Ucapan &amp; doa (opsional)</label>
+    <textarea id="ucap" maxlength="300" placeholder="Tulis ucapan untuk kedua mempelai"></textarea>
+    <button type="submit">Kirim via WhatsApp</button>
+    <button type="button" class="alt" id="copy">Salin pesan</button>
+    <div id="msg"></div>
+  </form>
+</section>
+
+<section>
+  <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+  <p class="muted">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+  <h3 style="margin-top:18px" id="sign"></h3>
+  <p class="muted">Keluarga Bpk. Subli &amp; Ibu Dede Aryana<br>Keluarga Bpk. H. Asmuni &amp; Ibu Hj. Yoyoh</p>
+</section>
+
+<footer>Terima kasih atas doa dan kehadiran Anda.</footer>
+</div>
+
+<script>
+// ===== Ubah data di sini =====
+var BRIDE = "Siti Sopiah";            // nama mempelai wanita
+var GROOM = "Muhammad Ade Kuesini";
+var WA_NUMBER = "";                   // ← nomor WhatsApp penerima RSVP, format 628xxxxxxxxxx
+var MAPS_QUERY = "Kp. Sirampog, Desa Cipinang, Rumpin, Bogor";
+// =============================
+document.getElementById("hero-title").innerHTML = BRIDE + ' <span class="amp">&amp;</span> ' + GROOM;
+document.getElementById("bride").textContent = BRIDE;
+document.getElementById("sign").textContent = BRIDE + " & " + GROOM;
+document.getElementById("map").addEventListener("click", function(){
+  window.open("https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(MAPS_QUERY), "_blank", "noopener");
+});
+function buildMsg(){
+  var s = document.querySelector('input[name="hadir"]:checked').value;
+  var t = "Assalamu’alaikum. Konfirmasi kehadiran pernikahan " + BRIDE + " & " + GROOM +
+    " (Minggu, 27 Desember 2026).\n\nNama: " + document.getElementById("nama").value.trim() +
+    "\nKehadiran: " + s;
+  if (s === "Hadir") t += "\nJumlah tamu: " + document.getElementById("jml").value;
+  var u = document.getElementById("ucap").value.trim();
+  if (u) t += "\nUcapan: " + u;
+  return t;
+}
+var msg = document.getElementById("msg");
+document.getElementById("rsvp").addEventListener("submit", function(e){
+  e.preventDefault();
+  var text = buildMsg();
+  if (!WA_NUMBER) { msg.textContent = "Nomor WhatsApp belum diatur. Silakan salin pesan lalu kirim manual."; return; }
+  window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+  msg.textContent = "Terima kasih! Silakan tekan kirim di WhatsApp.";
+});
+document.getElementById("copy").addEventListener("click", function(){
+  var f = document.getElementById("nama");
+  if (!f.value.trim()) { f.focus(); msg.textContent = "Mohon isi nama terlebih dahulu."; return; }
+  var text = buildMsg();
+  try { navigator.clipboard.writeText(text).then(function(){ msg.textContent = "Pesan disalin. Silakan tempel dan kirim."; }, function(){ msg.textContent = text; }); }
+  catch (err) { msg.textContent = text; }
+});
+</script>
+</body>
+</html>
